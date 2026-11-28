@@ -6,11 +6,11 @@
 
 backend:
   name: github
-  repo: mahat4645-droid/star-news-11
+  repo: starnews11com-jpg/star-news-11
   branch: main
 
-site_url: https://star-news-11.pages.dev
-display_url: https://star-news-11.pages.dev
+site_url: https://star-news-11.starnews11-com.workers.dev
+display_url: https://star-news-11.starnews11-com.workers.dev
 logo_url: /favicon.svg
 
 # Site-wide uploads (logo, author photos). Story images are stored inside each story's folder.
