@@ -1,3 +1,64 @@
 {
-  "ads": []
+  "ads": [
+    {
+      "name": "चैरब जैन",
+      "active": true,
+      "placement": "top",
+      "order": 1,
+      "slide": true,
+      "image": "/uploads/810988.webp",
+      "link": "",
+      "code": ""
+    },
+    {
+      "name": "सचिन गुप्ता",
+      "active": true,
+      "placement": "top",
+      "order": 2,
+      "slide": true,
+      "image": "/uploads/805435.webp",
+      "link": "",
+      "code": ""
+    },
+    {
+      "name": "स्टार न्यूज़ 11",
+      "active": true,
+      "placement": "top",
+      "order": 3,
+      "slide": true,
+      "image": "/uploads/810998.webp",
+      "link": "",
+      "code": ""
+    },
+    {
+      "name": "अक्षय प्रताप",
+      "active": true,
+      "placement": "story",
+      "order": 1,
+      "slide": true,
+      "image": "/uploads/804998.webp",
+      "link": "",
+      "code": ""
+    },
+    {
+      "name": "सौरभ",
+      "active": true,
+      "placement": "story",
+      "order": 2,
+      "slide": true,
+      "image": "/uploads/805493.webp",
+      "link": "",
+      "code": ""
+    },
+    {
+      "name": "अनिल",
+      "active": true,
+      "placement": "story",
+      "order": null,
+      "slide": true,
+      "image": "/uploads/805513.webp",
+      "link": "",
+      "code": ""
+    }
+  ]
 }
