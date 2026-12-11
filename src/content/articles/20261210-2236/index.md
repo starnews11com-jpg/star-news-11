@@ -8,8 +8,8 @@ cover: 941837-1.webp
 cover_alt: ''
 cover_caption: ''
 photos: []
-youtube: ''
-facebook: ''
+youtube: https://youtu.be/M3Bd0su4KB4?si=rBW6sOCyClhn_bsk
+facebook: https://www.facebook.com/share/v/153MdMaqcBz/
 tags: []
 featured: true
 breaking: true
