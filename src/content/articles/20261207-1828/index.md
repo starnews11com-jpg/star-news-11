@@ -11,7 +11,7 @@ photos: []
 youtube: ''
 facebook: ''
 tags:
-  - अर्ध कुम्भ 2017 भ्रष्टाचार
+  - अर्ध कुम्भ 2027 भ्रष्टाचार
 featured: true
 breaking: true
 draft: false
