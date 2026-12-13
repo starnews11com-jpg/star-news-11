@@ -8,7 +8,7 @@ cover: 951718.webp
 cover_alt: ''
 cover_caption: ''
 photos: []
-youtube: ''
+youtube: https://youtu.be/j0iIH6Fk2T8?si=OVFfbXQhO8sI0ONh
 facebook: https://www.facebook.com/share/v/1G6PFepXZ8/
 tags: []
 featured: true
