@@ -16,6 +16,8 @@ breaking: true
 draft: false
 ---
 
+**News Report | Asif Khan** 
+
 Photographer Parth Malik’s portraits of musicians are increasingly finding their way onto album covers. Interestingly, he says he never sets out to create album artwork. His approach is simple: photograph musicians as people, not as performers.
 
 One such portrait was of Raga, a prominent name in Indian hip-hop, considered one of the pioneers of Delhi’s underground rap scene and currently signed to Def Jam India. Malik photographed him at a studio in Noida, where Raga was working with producer Wamp, a close friend of the photographer. The picture was originally intended for Malik’s personal archive but was later chosen as the cover for Raga’s song ‘GTA NCR’.
@@ -26,7 +28,7 @@ His other notable works include covers for ‘Bekhabar’ by Raghav and Barf, an
 
 Explaining his philosophy, Malik says, “My photographs are my effort to turn the mundane into the extraordinary.”
 
-In conversation with Parth Malik
+**In conversation with Parth Malik**
 
 What’s an ordinary moment you’ve photographed that felt extraordinary?
 
