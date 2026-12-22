@@ -4,7 +4,7 @@ excerpt: भाननेड़ा रोड और नाथूखेड़ी �
 category: crime
 author: ''
 date: 2026-12-22T15:18:00Z
-cover: 982832.webp
+cover: 982862.webp
 cover_alt: ''
 cover_caption: ''
 photos: []
