@@ -1,22 +1,22 @@
 {
   "ads": [
     {
-      "name": "चैरब जैन",
+      "name": "सचिन पूजा",
       "active": true,
       "placement": "top",
       "order": 1,
       "slide": true,
-      "image": "/uploads/810988.webp",
+      "image": "/uploads/1017470.webp",
       "link": "",
       "code": ""
     },
     {
-      "name": "सचिन गुप्ता",
+      "name": "सौरभ",
       "active": true,
       "placement": "top",
       "order": 2,
       "slide": true,
-      "image": "/uploads/805435.webp",
+      "image": "/uploads/1017873.webp",
       "link": "",
       "code": ""
     },
@@ -26,27 +26,27 @@
       "placement": "top",
       "order": 3,
       "slide": true,
-      "image": "/uploads/810998.webp",
+      "image": "/uploads/1017119.webp",
       "link": "",
       "code": ""
     },
     {
-      "name": "अक्षय प्रताप",
+      "name": "ऐज़ाज़",
       "active": true,
       "placement": "story",
       "order": 1,
       "slide": true,
-      "image": "/uploads/804998.webp",
+      "image": "/uploads/1019407.webp",
       "link": "",
       "code": ""
     },
     {
-      "name": "सौरभ",
+      "name": "चैरब",
       "active": true,
       "placement": "story",
       "order": 2,
       "slide": true,
-      "image": "/uploads/805493.webp",
+      "image": "/uploads/1017902.webp",
       "link": "",
       "code": ""
     },
