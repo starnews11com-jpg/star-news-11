@@ -59,6 +59,16 @@
       "image": "/uploads/805513.webp",
       "link": "",
       "code": ""
+    },
+    {
+      "name": "अक्षय प्रताप",
+      "active": true,
+      "placement": "top",
+      "order": 4,
+      "slide": true,
+      "image": "/uploads/1022133.webp",
+      "link": "",
+      "code": ""
     }
   ]
 }
